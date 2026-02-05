@@ -5,7 +5,7 @@ from azure.core.credentials import AzureKeyCredential
 
 # Configuration
 endpoint = "https://models.github.ai/inference"
-model = "deepseek/DeepSeek-V3-0324"
+model = "gpt-4o-mini"
 token = os.environ.get("GITHUB_TOKEN")
 
 if not token:
